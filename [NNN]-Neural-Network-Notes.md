@@ -24,4 +24,7 @@ Layers are connected (cross-referenced across all nodes) from one layer to the n
 No recurrence, internal cycles, layers are strictly connected to the next layer.
 "Universal function approximator" -> using to approximate a Q(s,a) for example
 
-
+### Recurrent Networks:
+Recurrent networks contain a directed cycle at one or many layers, or neurons.
+#### Long-Short term memory:
+..TODO
