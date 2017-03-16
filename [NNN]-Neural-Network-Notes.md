@@ -4,7 +4,8 @@ Training set is given: Set of inputs with known outputs.
 Weights of network are adjusted to best match result of training data
 As it applies to the game: not useful because training data needs to be populated, and input:output matching needs to be known (this may be a variable relationship)
 ### Reinforcement Learning:
-#### Q-Learning.  Neural network serves as a Q-function: where Q(state, action)->returns some Score.  
+#### Q-Learning.  
+Neural network serves as a Q-function: where Q(state, action)->returns some Score.  
 Given a set of actions on some known State, Q(s, a) can give indicate best action of state-action pairs, based on *predicted* score.
 This will be the best (as I see it currently) strategy for a game-like environment, where a score/metric can be produced.  
 ### Unsupervised Learning:
