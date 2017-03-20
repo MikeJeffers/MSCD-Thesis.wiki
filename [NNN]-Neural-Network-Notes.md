@@ -26,5 +26,13 @@ No recurrence, internal cycles, layers are strictly connected to the next layer.
 
 ### Recurrent Networks:
 Recurrent networks contain a directed cycle at one or many layers, or neurons.
+#### Elman:
+Hidden layer connects to other internal hidden layer, feeding forward its previous activation values from its function in each pass.
+#### Jordan:
+Output layer becomes recurrent with input layer.
 #### Long-Short term memory:
 ..TODO
+
+## Deep networks:
+### Deep Belief Networks:
+Comprised of several Restricted Boltzman Machines(RBM)
