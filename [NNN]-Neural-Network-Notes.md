@@ -9,8 +9,7 @@ Neural network serves as a Q-function: where Q(state, action)->returns some Scor
 Given a set of actions on some known State, Q(s, a) can give indicate best action of state-action pairs, based on *predicted* score.
 This will be the best (as I see it currently) strategy for a game-like environment, where a score/metric can be produced.  
 ### Unsupervised Learning:
-Not yet using this...  problem of game is not well suited to clustering or estimation 
-There may be some other pattern recognition at a lower level that can be employed.  TODO: explore as tool in larger AI framework
+Best used to cluster or encode data for further processing.  This might be a good strategy to encode input vector from game-state for other learning networks.
 
 ## Training algorithms:
 ### Backpropagation:
