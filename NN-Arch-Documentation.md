@@ -1,3 +1,20 @@
+4/7:  
+Further developments.
+Problem now decomposed into Zone Decision, and Location as a result of evaluating Tile-states and Zone-states GIVEN the Zone choice made by the ZoneDecider.  
+City properties are sufficiently represented as RCI demand values.  The ZoneDecider currently is offline trained as a supervised MLP.  This is still fairly dumb, as the maximum zone demand could be the zone-decision in most all cases.  Additional City property input can perhaps allow this to have higher degree of complexity.  
+The ZoneMapper and TileMapper now fall under another interface, that of a Mapper.  This scores the whole world-space (tile array) with a double array of the same size.  Each enforces its own policy.  The input layer encoding is separated into a WorldRepresentation class that handles how to take some Model data and produce well-formed normalized double input of correct array sizes for each input type.  
+This value-map can now be used as an input, where the two are compared (and weighted) into another larger MLP which can further decide how each map input influences an action choice.  (TODO)  
+For now, the maps values are averaged for each cell, the highest value over the map becomes the target location to apply a Zoning change to.  
+
+TODOs:  Provide interface method addCase(prev, current, action, and USERScore) where userscore can allow user to rate actions (their own, or actions they observe the AI making).  Regardless of the model-scoring methods, the user might see something that might show benefits later, but dont result in immediate returns in game-score.  This will allow more manual interaction between the AI system and user, and add additional complexity tpo the online reinforcement learning process.
+
+
+
+
+
+
+
+
 3/29:  
 Current architecture has broken down problem of making move into two parts:  
 1)  Where to zone?  
